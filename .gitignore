@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.pdf
+tmp_pdfs/
+batch_report.json
+.venv/
+venv/
